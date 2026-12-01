@@ -1,0 +1,3 @@
+LDR R1, =0x80
+LDR R2, =0x88
+STR R1, [R2]
